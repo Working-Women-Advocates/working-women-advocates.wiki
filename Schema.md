@@ -11,6 +11,10 @@
 
 ### Volunteers
 
+### Teams
+
 ### Donations
+
+### Core Team Contact Info
 
 
