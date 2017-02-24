@@ -5,6 +5,7 @@
 ### Users (exists)
 * _should our team would go in this section?_
 * roles - admin & advocates
+* Advocates - therapy, legal, financial, job coach, general
 
 ### Allies
 
